@@ -1,7 +1,12 @@
+import { Layout } from '@/components/Layout';
 import { ForexTradingBot } from '@/components/ForexTradingBot';
 
 const Index = () => {
-  return <ForexTradingBot />;
+  return (
+    <Layout>
+      <ForexTradingBot />
+    </Layout>
+  );
 };
 
 export default Index;
